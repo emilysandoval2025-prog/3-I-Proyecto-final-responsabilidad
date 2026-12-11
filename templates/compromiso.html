@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Compromiso</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="menu">
+        <a href="/">Inicio</a>
+        <a href="/situaciones">Situaciones</a>
+        <a href="/acuerdos">Acuerdos</a>
+        <a href="/compromiso">Compromiso</a>
+        <a href="/recursos">Recursos</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- ENCABEZADO -->
+        <h1>Compromiso</h1>
+
+        <p>Las decisiones se demuestran con acciones.</p>
+
+        <!-- IMAGEN -->
+        <img
+            src="https://images.unsplash.com/photo-1681505531034-8d67054e07f6?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="Compromiso escolar"
+            style="width:70%; border-radius:12px; margin-bottom:1rem;"
+        >
+
+        <hr>
+
+        <!-- CARACTERÍSTICAS -->
+        <h2>Características de un estudiante comprometido</h2>
+
+        <article>
+            <ul>
+                <li><strong>Puntualidad:</strong> llegar a tiempo a clases y actividades escolares.</li>
+                <li><strong>Constancia:</strong> mantener el esfuerzo incluso cuando una actividad resulta difícil.</li>
+                <li><strong>Participación:</strong> involucrarse en las clases y actividades escolares.</li>
+                <li><strong>Organización:</strong> planificar tareas, proyectos y tiempos de estudio.</li>
+                <li><strong>Responsabilidad:</strong> aceptar las consecuencias de nuestras decisiones.</li>
+            </ul>
+        </article>
+
+        <hr>
+
+        <!-- FORMULARIO DE COMPROMISO -->
+        <h2>Haz tu compromiso</h2>
+
+        <p>Elige una acción que cumplirás de ahora en adelante.</p>
+
+        <label for="compromiso">Selecciona tu compromiso:</label>
+
+        <select id="compromiso" name="compromiso">
+            <option value="">-- Elige una opción --</option>
+            <option value="Llegar puntual a mis clases">Llegar puntual a mis clases</option>
+            <option value="Entregar mis trabajos en fecha">Entregar mis trabajos en fecha</option>
+            <option value="Participar activamente en clase">Participar activamente en clase</option>
+            <option value="Cumplir los acuerdos escolares">Cumplir los acuerdos escolares</option>
+            <option value="Revisar mi agenda todos los días">Revisar mi agenda todos los días</option>
+        </select>
+
+        <button id="btnCompromiso" type="button">
+            Confirmar mi compromiso
+        </button>
+
+        <p id="resultado"></p>
+
+        <hr>
+
+        <!-- RECORDATORIO -->
+        <h2>Recuerda</h2>
+
+        <p>
+            El compromiso no se demuestra con promesas, sino con
+            acciones constantes. Cada pequeño esfuerzo contribuye
+            a alcanzar tus metas.
+        </p>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='js/interacciones.js') }}"></script>
+
+</body>
+
+</html>

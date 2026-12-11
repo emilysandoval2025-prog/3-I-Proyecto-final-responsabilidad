@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recursos | El Efecto de Tus Decisiones</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="menu">
+        <a href="/">Inicio</a>
+        <a href="/situaciones">Situaciones</a>
+        <a href="/acuerdos">Acuerdos</a>
+        <a href="/compromiso">Compromiso</a>
+        <a href="/recursos">Recursos</a>
+    </nav>
+
+    <main class="container">
+        <header>
+            <h1>{{ titulo }}</h1>
+            <p>{{ descripcion }}</p>
+            <img src="https://plus.unsplash.com/premium_photo-1706220647960-280d7ae9b532?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Herramientas de organización escolar" style="width:70%; border-radius:12px; margin-top:1rem;">
+        </header>
+
+        <section>
+            <h2>Herramientas de organización</h2>
+            <div class="grid">
+                <article>
+                    <h3>Agenda escolar</h3>
+                    <p>Anota tareas, fechas de entrega, exámenes y actividades importantes para evitar olvidos.</p>
+                </article>
+                <article>
+                    <h3>Calendario</h3>
+                    <p>Organiza tus actividades por día y establece recordatorios para fechas importantes.</p>
+                </article>
+                <article>
+                    <h3>Lista de pendientes</h3>
+                    <p>Divide tus actividades en tareas pequeñas y marca cada una cuando la termines.</p>
+                </article>
+                <article>
+                    <h3>Espacio de estudio</h3>
+                    <p>Mantén un lugar ordenado y libre de distracciones para concentrarte mejor.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Hábitos que pueden ayudarte</h2>
+            <article>
+                <ul>
+                    <li>Establece horarios de estudio.</li>
+                    <li>Prioriza las actividades más urgentes.</li>
+                    <li>Divide los trabajos grandes en pequeñas etapas.</li>
+                    <li>Revisa tus pendientes diariamente.</li>
+                    <li>Reserva tiempo para descansar.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Consejo importante</h2>
+            <p>No necesitas hacer todo al mismo tiempo. Una buena organización te permite avanzar sin acumular pendientes y cumplir tus responsabilidades académicas.</p>
+        </section>
+    </main>
+</body>
+</html>

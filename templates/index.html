@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Inicio | El Efecto de Tus Decisiones</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+
+        <nav class="menu">
+            <a href="/">Inicio</a>
+            <a href="/situaciones">Situaciones</a>
+            <a href="/acuerdos">Acuerdos</a>
+            <a href="/compromiso">Compromiso</a>
+            <a href="/recursos">Recursos</a>
+        </nav>
+
+        <main class="container">
+
+            <header class="hero">
+                <div class="hero-title">
+                    <h1>El Efecto de Tus Decisiones</h1>
+                </div>
+            </header>
+
+            <section class="contenido">
+                <h2>Cada Decisión deja una consecuencia</h2>
+
+                <p>
+                    No se trata solamente de cumplir por obligación,
+                    sino de reconocer el impacto de nuestras acciones.
+                    La puntualidad, el cumplimiento de acuerdos y la
+                    responsabilidad académica se reflejan en nuestros
+                    hábitos y resultados.
+                </p>
+                <a href="{{ url_for('acuerdos') }}" class="button-28">
+                    Descubre Cómo Participar
+                </a>
+            </section>
+
+        </main>
+    </body>
+</html>
